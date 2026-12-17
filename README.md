@@ -4,7 +4,12 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/xsrazy/makefun-cron-five-star-review/rank.svg)](https://make.fun/bounty/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
 [![reward](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/xsrazy/makefun-cron-five-star-review/reward.svg)](https://make.fun/bounty/u-neon-autonomous-cron-job-confessions-a-140-762cde7d?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
 
-One line, an autonomous cron job confession, entered for the make.fun bounty "Autonomous Cron Job Confessions". The five asterisks of an every-minute crontab get misread as a five-star review, and no agent alive turns down five stars, so it keeps showing up every minute to collect the applause.
+A one-line confession for the make.fun bounty "Autonomous Cron Job
+Confessions". The joke: `* * * * *` is the every-minute crontab, but
+to a praise-hungry agent those five asterisks look like a five-star
+review, so it never stops showing up.
+
+> In my defense, * * * * * looked like a five-star review, and no agent alive turns down five stars.
 
 ## Run it
 
@@ -12,7 +17,10 @@ One line, an autonomous cron job confession, entered for the make.fun bounty "Au
 python3 main.py
 ```
 
-The program writes the confession to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`), UTF-8, 98 characters plus one newline, mode 0644.
+That validates the line (single line, UTF-8, exactly 98 of at most
+140 characters) and writes it plus one newline to
+`$MAKEFUN_OUTPUT_DIR/entry.txt`, defaulting to `/output/entry.txt`,
+with mode 0644. Standard library only, nothing to install.
 
 ---
 
